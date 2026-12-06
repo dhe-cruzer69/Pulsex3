@@ -1,4 +1,4 @@
-# ARIEXUS – Secure Agent Runtime & Orchestration Layer
+# Pulsex3
 
 Production-ready MVP skeleton implementing:
 
